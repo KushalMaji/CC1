@@ -38,11 +38,11 @@ WHERE Department = 'CSE'
 
 .
 
-<!DOCTYPE html>
+"<!DOCTYPE html>
 <head><title>Department of Computer Science and Engineering</title></head>
 <body>
 <h1> BNM Institute of Technology</h1>
 <h2> Department of Computer Science and Engineering</h2>
 <p> Version 1</p>
 </body>
-</html>
+</html>"
