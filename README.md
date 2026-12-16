@@ -11,15 +11,11 @@ pwd
 ls
 ```
 .
-.
-.
 ```
 SELECT *
 FROM "StudentData1"
 WHERE Department = 'CSE'
 ```
-.
-.
 .
 ```
 {
@@ -35,7 +31,6 @@ WHERE Department = 'CSE'
 }
 ```
 .
-
 ```
 html
 <!DOCTYPE html>
